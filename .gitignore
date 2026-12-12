@@ -1,0 +1,8 @@
+# Временные файлы
+*.tmp
+*.log
+*.bak
+Thumbs.db
+.DS_Store
+.vscode/
+build/
